@@ -29,7 +29,7 @@ export const Route = createFileRoute("/")({
       { title: "Incaico's — Verdadero chocolate peruano" },
       { name: "description", content: "Grageas bañadas en chocolate 60% cacao, tabletas para taza 100% cacao criollo orgánico y polvo de cacao natural. Pide por WhatsApp." },
       { property: "og:title", content: "Incaico's — Verdadero chocolate peruano" },
-      { property: "og:description", content: "Regala chocolate peruano esta Navidad. Pide por WhatsApp." },
+      { property: "og:description", content: "Del campo a tu mesa. Pide por WhatsApp." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
     ],
