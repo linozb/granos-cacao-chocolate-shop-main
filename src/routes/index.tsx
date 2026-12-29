@@ -65,11 +65,11 @@ const categories: { id: "todos" | Group; label: string }[] = [
   { id: "cafe", label: "Café" },
   { id: "miel", label: "Miel" },
 ];
-
+const SHOW_PROMOS = false;
 const navLinks = [
   { href: "#productos", label: "Productos" },
-  { href: "#navidad", label: "Navidad" },
-  { href: "#promociones", label: "Promociones" },
+  //{ href: "#navidad", label: "Navidad" },
+  //{ href: "#promociones", label: "Promociones" },
   { href: "#nosotros", label: "Nosotros" },
   { href: "#contacto", label: "Contáctanos" },
 ];
@@ -257,7 +257,6 @@ function Index() {
           <p className="mt-5 max-w-lg text-chocolate-foreground/75">De nuestras tierras a tu mesa: cacao criollo 100%, grageas bañadas con chocolate al 60% cacao, café molido 100% arábica, polvo de cacao 100% natural y miel de abeja pura o cruda 100% natural.</p>
           <div className="mt-9 flex flex-wrap justify-center gap-3">
             <a href="#productos" className="gold-btn px-10 py-4 text-sm font-bold uppercase tracking-[0.35em]">Ver productos</a>
-            <a href="#navidad" className="border border-primary px-8 py-4 text-sm font-semibold uppercase tracking-[0.25em] text-primary hover:bg-primary hover:text-primary-foreground">Combo navideño</a>
           </div>
         </div>
       </section>
@@ -292,7 +291,7 @@ function Index() {
         </div>
       </section>
 
-
+{SHOW_PROMOS && (
    <section id="navidad" className="xmas-bg scroll-mt-24 px-5 py-20 md:py-28">
     <div className="mx-auto mb-14 max-w-6xl text-center">
           <h2 className="font-serif text-4xl font-semibold uppercase leading-none text-secondary sm:text-5xl md:text-6xl">Navidad</h2>
@@ -318,7 +317,8 @@ function Index() {
     </Frame>
   </div>
 </section>
-
+)}
+    {SHOW_PROMOS && (
       <section id="promociones" className="xmas-bg scroll-mt-24 px-5 py-20 md:py-28">
         <div className="mx-auto mb-14 max-w-6xl text-center">
           <h2 className="font-serif text-4xl font-semibold uppercase leading-none text-secondary sm:text-5xl md:text-6xl">Promociones</h2>
@@ -345,7 +345,7 @@ function Index() {
             </button>
           </Frame>
         </div>
-      </section>
+      </section>)}
 
       <section id="nosotros" className="lattice scroll-mt-24 px-5 py-20 text-center">
         <Eyebrow>Nuestro origen</Eyebrow>
